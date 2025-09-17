@@ -13,4 +13,7 @@ export const MONTHS = {
   12: "décembre",
 };
 
-export const getMonth = (date) => MONTHS[date.getMonth()];
+export const getMonth = (dateString) => {
+  const date = new Date(dateString);
+  return MONTHS[date.getMonth() + 1];
+};
